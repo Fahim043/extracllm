@@ -1,0 +1,73 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="26" fill="#fbfaf7"/>
+  <rect x="34" y="34" width="214" height="652" rx="18" fill="#17211c"/>
+  <rect x="58" y="64" width="48" height="48" rx="10" fill="#e6b85f"/>
+  <text x="82" y="94" text-anchor="middle" font-family="Inter, Arial" font-size="18" font-weight="800" fill="#17211c">LM</text>
+  <text x="122" y="82" font-family="Inter, Arial" font-size="22" font-weight="800" fill="#f7fbf8">LegalDoc Mentor</text>
+  <text x="122" y="105" font-family="Inter, Arial" font-size="13" fill="#b8c5bd">Grounded drafting workbench</text>
+  <line x1="58" y1="142" x2="224" y2="142" stroke="#35433b"/>
+  <g font-family="Inter, Arial" font-size="14" fill="#c9d4ce">
+    <text x="58" y="181">Ollama</text><rect x="174" y="164" width="50" height="24" rx="12" fill="#19715c"/><text x="199" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ready</text>
+    <text x="58" y="222">Qdrant</text><rect x="174" y="205" width="50" height="24" rx="12" fill="#19715c"/><text x="199" y="222" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ready</text>
+    <text x="58" y="263">OCR</text><rect x="174" y="246" width="50" height="24" rx="12" fill="#19715c"/><text x="199" y="263" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ready</text>
+  </g>
+  <rect x="58" y="618" width="166" height="42" rx="10" fill="#24332b"/>
+  <text x="74" y="644" font-family="Inter, Arial" font-size="13" fill="#dce6df">Global rules</text>
+  <circle cx="201" cy="639" r="13" fill="#2b5f9e"/>
+  <text x="201" y="644" text-anchor="middle" font-family="Inter, Arial" font-size="12" font-weight="800" fill="#fff">3</text>
+
+  <text x="282" y="76" font-family="Inter, Arial" font-size="30" font-weight="800" fill="#17211c">Review workbench</text>
+  <text x="282" y="102" font-family="Inter, Arial" font-size="15" fill="#64726b">Upload once. Extraction, evidence, and editable draft appear together.</text>
+  <rect x="1050" y="58" width="108" height="42" rx="10" fill="#fff" stroke="#dfe5df"/>
+  <text x="1104" y="84" text-anchor="middle" font-family="Inter, Arial" font-size="14" fill="#17211c">Refresh</text>
+
+  <rect x="282" y="128" width="876" height="64" rx="14" fill="#fff" stroke="#dfe5df"/>
+  <rect x="302" y="142" width="180" height="36" rx="8" fill="#f5f4ef" stroke="#dfe5df" stroke-dasharray="4 4"/>
+  <text x="392" y="165" text-anchor="middle" font-family="Inter, Arial" font-size="14" fill="#64726b">Choose file</text>
+  <rect x="494" y="142" width="128" height="36" rx="8" fill="#096b68"/>
+  <text x="558" y="165" text-anchor="middle" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#fff">Extract + draft</text>
+  <rect x="636" y="142" width="358" height="36" rx="8" fill="#fff" stroke="#dfe5df"/>
+  <text x="652" y="165" font-family="Inter, Arial" font-size="13" fill="#64726b">Generate a case fact summary...</text>
+  <rect x="1008" y="142" width="130" height="36" rx="8" fill="#fff" stroke="#dfe5df"/>
+  <text x="1073" y="165" text-anchor="middle" font-family="Inter, Arial" font-size="13" fill="#17211c">English + Bangla</text>
+
+  <rect x="282" y="214" width="640" height="446" rx="14" fill="#fff" stroke="#dfe5df"/>
+  <rect x="282" y="214" width="640" height="54" rx="14" fill="#fff"/>
+  <line x1="282" y1="268" x2="922" y2="268" stroke="#dfe5df"/>
+  <text x="304" y="248" font-family="Inter, Arial" font-size="18" font-weight="800" fill="#17211c">Document + draft</text>
+  <text x="790" y="248" font-family="Inter, Arial" font-size="13" fill="#64726b">doc_454f49aed4bc</text>
+  <rect x="306" y="290" width="126" height="50" rx="8" fill="#f8f7f2"/>
+  <text x="322" y="311" font-family="Inter, Arial" font-size="12" fill="#64726b">Pages</text>
+  <text x="322" y="331" font-family="Inter, Arial" font-size="24" font-weight="800" fill="#17211c">1</text>
+  <rect x="448" y="290" width="156" height="50" rx="8" fill="#f8f7f2"/>
+  <text x="464" y="311" font-family="Inter, Arial" font-size="12" fill="#64726b">Indexed chunks</text>
+  <text x="464" y="331" font-family="Inter, Arial" font-size="24" font-weight="800" fill="#17211c">1</text>
+  <rect x="306" y="358" width="570" height="62" rx="10" fill="#fff" stroke="#ebe7df"/>
+  <text x="324" y="382" font-family="Inter, Arial" font-size="13" font-weight="800" fill="#17211c">USD $4,250.00</text>
+  <text x="324" y="404" font-family="Inter, Arial" font-size="13" fill="#64726b">page 1 - monthly rent is due on the first day of each month</text>
+  <line x1="282" y1="444" x2="922" y2="444" stroke="#dfe5df"/>
+  <text x="304" y="476" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#17211c">Editable draft</text>
+  <rect x="770" y="458" width="120" height="38" rx="9" fill="#e9f2ef"/>
+  <text x="830" y="482" text-anchor="middle" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#064d4a">Regenerate</text>
+  <rect x="306" y="514" width="570" height="94" rx="10" fill="#fafaf8" stroke="#dfe5df"/>
+  <text x="326" y="542" font-family="Inter, Arial" font-size="14" fill="#17211c">Executive Summary</text>
+  <text x="326" y="568" font-family="Inter, Arial" font-size="13" fill="#64726b">The documents suggest a possible non-payment issue...</text>
+  <text x="326" y="592" font-family="Inter, Arial" font-size="13" fill="#64726b">Every factual line is cited with [E1].</text>
+
+  <rect x="946" y="214" width="212" height="214" rx="14" fill="#fff" stroke="#dfe5df"/>
+  <text x="968" y="248" font-family="Inter, Arial" font-size="18" font-weight="800" fill="#17211c">Evidence</text>
+  <text x="1090" y="248" font-family="Inter, Arial" font-size="13" fill="#64726b">1 passage</text>
+  <line x1="946" y1="268" x2="1158" y2="268" stroke="#dfe5df"/>
+  <rect x="966" y="292" width="172" height="104" rx="10" fill="#f8f7f2"/>
+  <text x="984" y="319" font-family="Inter, Arial" font-size="13" font-weight="800" fill="#2b5f9e">[E1] page 1</text>
+  <text x="984" y="347" font-family="Inter, Arial" font-size="12" fill="#64726b">Lease, rent ledger, notice note, and unclear handwritten area.</text>
+
+  <rect x="946" y="448" width="212" height="212" rx="14" fill="#fff" stroke="#dfe5df"/>
+  <text x="968" y="482" font-family="Inter, Arial" font-size="18" font-weight="800" fill="#17211c">Global edit memory</text>
+  <text x="1080" y="482" font-family="Inter, Arial" font-size="13" fill="#64726b">cross-doc</text>
+  <line x1="946" y1="502" x2="1158" y2="502" stroke="#dfe5df"/>
+  <text x="968" y="536" font-family="Inter, Arial" font-size="12" font-weight="800" fill="#064d4a">LEGAL_CAUTION</text>
+  <text x="968" y="562" font-family="Inter, Arial" font-size="12" fill="#17211c">Prefer cautious language before legal conclusions.</text>
+  <text x="968" y="604" font-family="Inter, Arial" font-size="12" font-weight="800" fill="#064d4a">GROUNDING</text>
+  <text x="968" y="630" font-family="Inter, Arial" font-size="12" fill="#17211c">Cite every factual paragraph with evidence IDs.</text>
+</svg>

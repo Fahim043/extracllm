@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LegalDoc Mentor</title>
+    <link rel="stylesheet" href="/ui/styles.css" />
+    <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script defer src="/ui/app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <div class="brand-mark">LM</div>
+          <div>
+            <h1>LegalDoc Mentor</h1>
+            <p>প্রমাণভিত্তিক ড্রাফটিং</p>
+          </div>
+        </div>
+
+        <div class="status-stack">
+          <div class="status-row">
+            <span>Ollama</span>
+            <strong id="ollamaStatus">checking</strong>
+          </div>
+          <div class="status-row">
+            <span>Qdrant</span>
+            <strong id="qdrantStatus">checking</strong>
+          </div>
+          <div class="status-row">
+            <span>OCR</span>
+            <strong id="ocrStatus">checking</strong>
+          </div>
+        </div>
+
+        <div class="memory-strip">
+          <span>Global rules</span>
+          <strong id="preferenceCount">0</strong>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <h2>Review workbench</h2>
+            <p>Upload once. Extraction, evidence, and editable draft appear together.</p>
+          </div>
+          <button class="ghost-button" id="refreshButton" type="button">
+            <i data-lucide="refresh-cw"></i>
+            Refresh
+          </button>
+        </header>
+
+        <section class="control-band" aria-label="Document controls">
+          <form id="uploadForm" class="upload-form">
+            <label class="file-picker">
+              <i data-lucide="file-up"></i>
+              <input id="fileInput" type="file" accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.tif,.tiff" />
+              <span id="fileLabel">Choose file / ফাইল</span>
+            </label>
+            <button class="primary-button" type="submit">
+              <i data-lucide="scan-text"></i>
+              Extract + draft
+            </button>
+          </form>
+
+          <div class="query-tools">
+            <input
+              id="queryInput"
+              type="text"
+              value="Generate a case fact summary with chronology, obligations, open questions, and cited evidence."
+              aria-label="Drafting query"
+            />
+            <select id="draftType" aria-label="Draft type">
+              <option value="case_fact_summary">Case fact summary</option>
+              <option value="internal_memo">Internal memo</option>
+              <option value="document_checklist">Document checklist</option>
+            </select>
+            <select id="languageMode" aria-label="Language mode">
+              <option value="bilingual">English + বাংলা</option>
+              <option value="english">English</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <section class="panel document-panel">
+            <div class="panel-heading">
+              <h3>Document + draft / ডকুমেন্ট + ড্রাফট</h3>
+              <span id="documentBadge">No document</span>
+            </div>
+            <div class="document-body">
+              <div class="extraction-block">
+                <div id="extractionSummary" class="empty-state">Upload a document to begin.</div>
+                <div id="structuredFields" class="field-list"></div>
+              </div>
+              <div class="draft-block">
+                <div class="draft-toolbar">
+                  <div>
+                    <strong>Editable draft</strong>
+                    <span id="draftBadge">Generated automatically after extraction</span>
+                  </div>
+                  <button class="secondary-button" id="regenerateButton" type="button">
+                    <i data-lucide="refresh-cw"></i>
+                    Regenerate
+                  </button>
+                </div>
+                <textarea id="draftEditor" spellcheck="true" placeholder="Generated draft"></textarea>
+                <div class="editor-actions">
+                  <button class="secondary-button" id="learnButton" type="button">
+                    <i data-lucide="sparkles"></i>
+                    Learn from edit
+                  </button>
+                  <button class="ghost-button" id="copyButton" type="button">
+                    <i data-lucide="clipboard"></i>
+                    Copy
+                  </button>
+                </div>
+                <div id="citationAudit" class="audit-bar"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel evidence-panel">
+            <div class="panel-heading">
+              <h3>Evidence / প্রমাণ</h3>
+              <span id="evidenceBadge">0 passages</span>
+            </div>
+            <div id="evidenceList" class="empty-state">Evidence used for the draft will appear here.</div>
+          </section>
+
+          <section class="panel memory-panel">
+            <div class="panel-heading">
+              <h3>Global edit memory / শেখা নিয়ম</h3>
+              <span id="memoryBadge">Cross-document</span>
+            </div>
+            <div id="learningResult" class="empty-state">Preferences learned from one document are reused on later documents.</div>
+            <div id="preferenceList" class="preference-list"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

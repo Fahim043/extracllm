@@ -1,0 +1,106 @@
+{
+  "draft_id": "draft_b27bd02df7c4",
+  "learned_patterns": [
+    {
+      "category": "legal_caution",
+      "rule": "Operator prefers cautious language and open questions, avoiding definitive legal conclusions.",
+      "confidence": 0.9,
+      "example_before": "The landlord may issue a notice of default if the outstanding rent is not cured within 10 days. [E1]",
+      "example_after": "The documents suggest a possible non-payment issue, but the available records do not establish a final legal conclusion. [E1] নথিগুলো সম্ভাব্য বকো ভাড়ার ইঙ্গিত দে, তবে চূড়ান্ত সিদ্ধান্তের আগে মূল প্রমাণ যাচাই দরকার। [E1]",
+      "applies_to": [
+        "case_fact_summary"
+      ]
+    },
+    {
+      "category": "legal_caution",
+      "rule": "Avoid definitive legal conclusions unless directly supported by cited evidence; prefer cautious language such as 'appears', 'may indicate', or 'the documents suggest'.",
+      "confidence": 0.78,
+      "example_before": "### Executive Summary / নির্বাহী সারাংশ: The case involves a lease agreement between North Bridge Holdings LLC and Rahman Trading BD Inc., with monthly rent of $4,250 due on the first day of each month. The tenant has defaulted on March and April 2026 payments, with only partial payment received in April 2026. The landlord may issue a notice of default if the outstanding rent is not cured within 1",
+      "example_after": "### Executive Summary / নির্বাহী সারাংশ: The case involves a lease agreement between North Bridge Holdings LLC and Rahman Trading BD Inc., with monthly rent of $4,250 due on the first day of each month. The tenant has defaulted on March and April 2026 payments, with only partial payment received in April 2026. The landlord may issue a notice of default if the outstanding rent is not cured within 1",
+      "applies_to": [
+        "case_fact_summary"
+      ]
+    },
+    {
+      "category": "grounding",
+      "rule": "Cite every factual paragraph and key bullet with evidence IDs rather than citing only the evidence table.",
+      "confidence": 0.74,
+      "example_before": "15 evidence citations",
+      "example_after": "17 evidence citations",
+      "applies_to": [
+        "case_fact_summary"
+      ]
+    }
+  ],
+  "updated_preferences": [
+    {
+      "id": "pref_10dfec99",
+      "scope": "global",
+      "category": "legal_caution",
+      "rule": "Operator prefers cautious language and open questions, avoiding definitive legal conclusions.",
+      "confidence": 0.9,
+      "times_observed": 1,
+      "first_seen": "2026-05-15T17:18:57.140711+00:00",
+      "last_seen": "2026-05-15T17:18:57.140711+00:00",
+      "applies_to": [
+        "case_fact_summary"
+      ],
+      "source_document_ids": [
+        "doc_9054359652ee"
+      ],
+      "examples": [
+        {
+          "before": "The landlord may issue a notice of default if the outstanding rent is not cured within 10 days. [E1]",
+          "after": "The documents suggest a possible non-payment issue, but the available records do not establish a final legal conclusion. [E1] নথিগুলো সম্ভাব্য বকো ভাড়ার ইঙ্গিত দে, তবে চূড়ান্ত সিদ্ধান্তের আগে মূল প্রমাণ যাচাই দরকার। [E1]"
+        }
+      ]
+    },
+    {
+      "id": "pref_3a462369",
+      "scope": "global",
+      "category": "legal_caution",
+      "rule": "Avoid definitive legal conclusions unless directly supported by cited evidence; prefer cautious language such as 'appears', 'may indicate', or 'the documents suggest'.",
+      "confidence": 0.78,
+      "times_observed": 1,
+      "first_seen": "2026-05-15T17:18:57.140934+00:00",
+      "last_seen": "2026-05-15T17:18:57.140934+00:00",
+      "applies_to": [
+        "case_fact_summary"
+      ],
+      "source_document_ids": [
+        "doc_9054359652ee"
+      ],
+      "examples": [
+        {
+          "before": "### Executive Summary / নির্বাহী সারাংশ: The case involves a lease agreement between North Bridge Holdings LLC and Rahman Trading BD Inc., with monthly rent of $4,250 due on the first day of each month. The tenant has defaulted on March and April 2026 payments, with only partial payment received in April 2026. The landlord may issue a notice of default if the outstanding rent is not cured within 1",
+          "after": "### Executive Summary / নির্বাহী সারাংশ: The case involves a lease agreement between North Bridge Holdings LLC and Rahman Trading BD Inc., with monthly rent of $4,250 due on the first day of each month. The tenant has defaulted on March and April 2026 payments, with only partial payment received in April 2026. The landlord may issue a notice of default if the outstanding rent is not cured within 1"
+        }
+      ]
+    },
+    {
+      "id": "pref_c36e20a2",
+      "scope": "global",
+      "category": "grounding",
+      "rule": "Cite every factual paragraph and key bullet with evidence IDs rather than citing only the evidence table.",
+      "confidence": 0.74,
+      "times_observed": 1,
+      "first_seen": "2026-05-15T17:18:57.141782+00:00",
+      "last_seen": "2026-05-15T17:18:57.141782+00:00",
+      "applies_to": [
+        "case_fact_summary"
+      ],
+      "source_document_ids": [
+        "doc_9054359652ee"
+      ],
+      "examples": [
+        {
+          "before": "15 evidence citations",
+          "after": "17 evidence citations"
+        }
+      ]
+    }
+  ],
+  "edit_event_path": "/Users/fahimafridi/Downloads/Folders10000/extracllm/storage/edit_memory/edit_events.jsonl",
+  "edited_draft_path": "/Users/fahimafridi/Downloads/Folders10000/extracllm/storage/drafts/draft_b27bd02df7c4_edited.md",
+  "future_use": "These global preferences are style, structure, caution, and grounding memory. They will be injected into future draft prompts for later documents without changing source evidence."
+}

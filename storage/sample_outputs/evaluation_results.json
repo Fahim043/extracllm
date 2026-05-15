@@ -1,0 +1,65 @@
+{
+  "document_id": "doc_9054359652ee",
+  "indexing": {
+    "indexed_chunks": 1,
+    "collection": "legal_evidence_chunks",
+    "status": "completed"
+  },
+  "retrieved_evidence_count": 1,
+  "learned_patterns": [
+    {
+      "category": "legal_caution",
+      "rule": "Operator prefers cautious language and open questions, avoiding definitive legal conclusions.",
+      "confidence": 0.9,
+      "example_before": "The landlord may issue a notice of default if the outstanding rent is not cured within 10 days. [E1]",
+      "example_after": "The documents suggest a possible non-payment issue, but the available records do not establish a final legal conclusion. [E1] নথিগুলো সম্ভাব্য বকো ভাড়ার ইঙ্গিত দে, তবে চূড়ান্ত সিদ্ধান্তের আগে মূল প্রমাণ যাচাই দরকার। [E1]",
+      "applies_to": [
+        "case_fact_summary"
+      ]
+    },
+    {
+      "category": "legal_caution",
+      "rule": "Avoid definitive legal conclusions unless directly supported by cited evidence; prefer cautious language such as 'appears', 'may indicate', or 'the documents suggest'.",
+      "confidence": 0.78,
+      "example_before": "### Executive Summary / নির্বাহী সারাংশ: The case involves a lease agreement between North Bridge Holdings LLC and Rahman Trading BD Inc., with monthly rent of $4,250 due on the first day of each month. The tenant has defaulted on March and April 2026 payments, with only partial payment received in April 2026. The landlord may issue a notice of default if the outstanding rent is not cured within 1",
+      "example_after": "### Executive Summary / নির্বাহী সারাংশ: The case involves a lease agreement between North Bridge Holdings LLC and Rahman Trading BD Inc., with monthly rent of $4,250 due on the first day of each month. The tenant has defaulted on March and April 2026 payments, with only partial payment received in April 2026. The landlord may issue a notice of default if the outstanding rent is not cured within 1",
+      "applies_to": [
+        "case_fact_summary"
+      ]
+    },
+    {
+      "category": "grounding",
+      "rule": "Cite every factual paragraph and key bullet with evidence IDs rather than citing only the evidence table.",
+      "confidence": 0.74,
+      "example_before": "15 evidence citations",
+      "example_after": "17 evidence citations",
+      "applies_to": [
+        "case_fact_summary"
+      ]
+    }
+  ],
+  "before_learning": {
+    "assertive_legal_phrase_count": 1,
+    "has_open_questions_section": true,
+    "citation_count": 15,
+    "cited_paragraphs": 15,
+    "total_non_heading_lines": 17,
+    "citation_coverage": 0.8824
+  },
+  "after_learning": {
+    "assertive_legal_phrase_count": 0,
+    "has_open_questions_section": true,
+    "citation_count": 14,
+    "cited_paragraphs": 14,
+    "total_non_heading_lines": 15,
+    "citation_coverage": 0.9333
+  },
+  "after_citation_audit": {
+    "cited_evidence_ids": [
+      "E1"
+    ],
+    "uncited_evidence_ids": [],
+    "unknown_citations": [],
+    "citation_count": 14
+  }
+}

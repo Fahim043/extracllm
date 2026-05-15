@@ -1,0 +1,18 @@
+{
+  "query": "Generate a case fact summary with chronology, obligations, rent amounts, open questions, and cited evidence.",
+  "document_id": "doc_9054359652ee",
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "chunk_id": "doc_9054359652ee_p1_c0",
+      "document_id": "doc_9054359652ee",
+      "filename": "sample_lease_notice.txt",
+      "page_number": 1,
+      "text": "NOTICE OF DEFAULT AND LEASE FILE NOTES\n\nLandlord: North Bridge Holdings LLC\nTenant: Rahman Trading BD Inc.\nProperty: 42 Harbor Road, Suite 5, Brooklyn, NY\nLease date: January 15, 2025\n\nThe lease file states that monthly rent is USD $4,250.00 and is due on the first day of each month.\nThe tenant is responsible for ordinary utilities and must keep the premises in clean condition.\n\nPayment ledger note:\nMarch 2026 rent: unpaid\nApril 2026 rent: unpaid\nPartial payment received: USD $1,000.00 on April 18, 2026\n\nNotice note dated May 2, 2026:\nThe landlord may issue a notice of default if outstanding rent is not cured within 10 days.\nThe scan is partly unclear around handwritten initials beside the May 2 note.\n\nবাংলা নোট:\nভাড়াটিয়ার মার্চ ও এপ্রিল ২০২৬ ভাড়া বকেয়া থাকতে পারে। হাতে লেখা অংশটি পুরোপুরি স্পষ্ট নয়।\nচূড়ান্ত আইনগত সিদ্ধান্তের আগে মূল নথি যাচাই করা দরকার।",
+      "score": 0.1845,
+      "extraction_method": "txt_text",
+      "page_confidence": 1.0,
+      "quality_flags": []
+    }
+  ]
+}

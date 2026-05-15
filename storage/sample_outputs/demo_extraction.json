@@ -1,0 +1,267 @@
+{
+  "document_id": "doc_9054359652ee",
+  "filename": "sample_lease_notice.txt",
+  "file_type": "txt",
+  "original_path": "/Users/fahimafridi/Downloads/Folders10000/extracllm/storage/raw/doc_9054359652ee/sample_lease_notice.txt",
+  "processing_summary": {
+    "total_pages": 1,
+    "native_text_pages": 1,
+    "ocr_pages": 0,
+    "enhanced_pages": 0,
+    "low_confidence_pages": [],
+    "average_ocr_confidence": null,
+    "ready_for_retrieval": true
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "extraction_method": "txt_text",
+      "text": "NOTICE OF DEFAULT AND LEASE FILE NOTES\n\nLandlord: North Bridge Holdings LLC\nTenant: Rahman Trading BD Inc.\nProperty: 42 Harbor Road, Suite 5, Brooklyn, NY\nLease date: January 15, 2025\n\nThe lease file states that monthly rent is USD $4,250.00 and is due on the first day of each month.\nThe tenant is responsible for ordinary utilities and must keep the premises in clean condition.\n\nPayment ledger note:\nMarch 2026 rent: unpaid\nApril 2026 rent: unpaid\nPartial payment received: USD $1,000.00 on April 18, 2026\n\nNotice note dated May 2, 2026:\nThe landlord may issue a notice of default if outstanding rent is not cured within 10 days.\nThe scan is partly unclear around handwritten initials beside the May 2 note.\n\nবাংলা নোট:\nভাড়াটিয়ার মার্চ ও এপ্রিল ২০২৬ ভাড়া বকেয়া থাকতে পারে। হাতে লেখা অংশটি পুরোপুরি স্পষ্ট নয়।\nচূড়ান্ত আইনগত সিদ্ধান্তের আগে মূল নথি যাচাই করা দরকার।",
+      "confidence": 1.0,
+      "quality": null,
+      "quality_flags": [],
+      "processed_image_path": null
+    }
+  ],
+  "structured_data": {
+    "parties": [
+      {
+        "value": "North Bridge Holdings LLC Tenant",
+        "field_type": "party",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "NOTICE OF DEFAULT AND LEASE FILE NOTES Landlord: North Bridge Holdings LLC Tenant: Rahman Trading BD Inc. Property: 42 Harbor Road, Suite 5, Brooklyn, NY Lease d",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "Landlord: North Bridge Holdings LLC",
+        "field_type": "party",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "Landlord: North Bridge Holdings LLC",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "llm_quote_exact"
+        }
+      },
+      {
+        "value": "Tenant: Rahman Trading BD Inc.",
+        "field_type": "party",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "Tenant: Rahman Trading BD Inc.",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "llm_quote_exact"
+        }
+      }
+    ],
+    "dates": [
+      {
+        "value": "January 15, 2025",
+        "field_type": "date",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "man Trading BD Inc. Property: 42 Harbor Road, Suite 5, Brooklyn, NY Lease date: January 15, 2025 The lease file states that monthly rent is USD $4,250.00 and is due on the fir",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "April 18, 2026",
+        "field_type": "date",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "rent: unpaid April 2026 rent: unpaid Partial payment received: USD $1,000.00 on April 18, 2026 Notice note dated May 2, 2026: The landlord may issue a notice of default if o",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "May 2, 2026",
+        "field_type": "date",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "id Partial payment received: USD $1,000.00 on April 18, 2026 Notice note dated May 2, 2026: The landlord may issue a notice of default if outstanding rent is not cured wi",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "March 2026 rent: unpaid, April 2026 rent: unpaid",
+        "field_type": "date",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "March 2026 rent: unpaid\nApril 2026 rent: unpaid",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "llm_quote_exact"
+        }
+      }
+    ],
+    "money_amounts": [
+      {
+        "value": "USD $4,250.00",
+        "field_type": "money_amount",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "yn, NY Lease date: January 15, 2025 The lease file states that monthly rent is USD $4,250.00 and is due on the first day of each month. The tenant is responsible for ordina",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "USD $1,000.00",
+        "field_type": "money_amount",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "note: March 2026 rent: unpaid April 2026 rent: unpaid Partial payment received: USD $1,000.00 on April 18, 2026 Notice note dated May 2, 2026: The landlord may issue a noti",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      }
+    ],
+    "addresses": [
+      {
+        "value": "42 Harbor Road",
+        "field_type": "address",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "S Landlord: North Bridge Holdings LLC Tenant: Rahman Trading BD Inc. Property: 42 Harbor Road, Suite 5, Brooklyn, NY Lease date: January 15, 2025 The lease file states that",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "42 Harbor Road, Suite 5, Brooklyn, NY",
+        "field_type": "address",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "Property: 42 Harbor Road, Suite 5, Brooklyn, NY",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "llm_quote_exact"
+        }
+      }
+    ],
+    "obligations": [
+      {
+        "value": "The tenant is responsible for ordinary utilities and must keep the premises in clean condition.",
+        "field_type": "obligation",
+        "confidence": 0.95,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "The tenant is responsible for ordinary utilities and must keep the premises in clean condition.",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "The landlord may issue a notice of default if outstanding rent is not cured within 10 days.",
+        "field_type": "obligation",
+        "confidence": 0.95,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "The landlord may issue a notice of default if outstanding rent is not cured within 10 days.",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      },
+      {
+        "value": "Tenant is responsible for ordinary utilities and must keep the premises in clean condition.",
+        "field_type": "obligation",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "The tenant is responsible for ordinary utilities and must keep the premises in clean condition.",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "llm_quote_exact"
+        }
+      }
+    ],
+    "document_types": [
+      {
+        "value": "Notice of Default",
+        "field_type": "document_type",
+        "confidence": 1.0,
+        "source": {
+          "document_id": "doc_9054359652ee",
+          "filename": "sample_lease_notice.txt",
+          "page_number": 1,
+          "quote": "NOTICE OF DEFAULT AND LEASE FILE NOTES Landlord: North Bridge Holdings LLC Tenant: Rahman Tradin",
+          "extraction_method": "txt_text",
+          "confidence": 1.0,
+          "quote_validated": true,
+          "validation_method": "direct_extraction"
+        }
+      }
+    ],
+    "unclear_sections": []
+  },
+  "output_json_path": "/Users/fahimafridi/Downloads/Folders10000/extracllm/storage/outputs/doc_9054359652ee_extraction.json"
+}
